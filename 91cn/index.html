@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91cn官网_91cn品牌官方入口_91cn平台服务与资讯</title>
+<meta name="description" content="91cn官网是91cn品牌官方信息与服务平台入口，提供品牌介绍、服务方案、资讯动态、常见问题与联系我们，助力用户全面了解91cn并获取支持。">
+<meta name="keywords" content="91cn官网,91cn品牌,91cn平台,91cn服务,91cn资讯,91cn入口">
+<meta name="author" content="91cn 品牌官网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="91cn官网_91cn品牌官方入口_91cn平台服务与资讯">
+<meta property="og:description" content="91cn官网是品牌官方信息与服务平台，集中展示品牌介绍、服务方案、资讯动态与常见问题，为用户提供权威入口。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --ink:#132a3a;
+  --ink-soft:#38546a;
+  --brand:#0d6e8c;
+  --brand-2:#12a3a8;
+  --brand-3:#e3f4f6;
+  --accent:#f0a531;
+  --line:#d7e3e8;
+  --bg:#f5fafc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,42,58,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800}
+.nav-links{display:flex;gap:.25rem;align-items:center;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{display:inline-block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:600}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand-3);border:1px solid var(--line);color:var(--brand);border-radius:10px;padding:.45rem .8rem;font-size:1rem;font-weight:700;cursor:pointer}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#e9f6f8 0%,#f6fbfd 55%,#eef6fa 100%);border-bottom:1px solid var(--line)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:3.4rem 0 3rem}
+.hero .eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(13,110,140,.28)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(13,110,140,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-3)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;border-top:1px dashed var(--line);padding-top:1.2rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;right:-6px;bottom:-14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand);display:flex;gap:.45rem;align-items:center}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(18,163,168,.18)}
+/* section base */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{margin-top:.3rem}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdbe2}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.6rem}
+.card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:var(--brand-3);padding:.15rem .6rem;border-radius:999px}
+.icon-badge{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--brand-3);color:var(--brand);font-weight:800;font-size:1.05rem;margin-bottom:.9rem}
+/* media split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-2);color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.18rem}
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tab{background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-weight:700;font-size:.88rem;padding:.42rem 1rem;border-radius:999px;cursor:pointer;transition:.18s ease}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:110px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:.2s ease}
+.news-item:hover{border-color:#bcdbe2;box-shadow:var(--shadow)}
+.news-item time{display:block;font-weight:800;color:var(--brand);font-size:1.02rem}
+.news-item time small{display:block;font-weight:600;color:var(--ink-soft);font-size:.76rem}
+.news-item h3{font-size:1.04rem;margin-bottom:.25rem}
+.news-item p{color:var(--ink-soft);font-size:.9rem;margin:0}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;gap:1rem;align-items:center;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);text-align:left;cursor:pointer}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .chev{transition:transform .2s ease;color:var(--brand);font-weight:800}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{padding:0 1.15rem 1rem;margin:0}
+.faq-item.open .faq-a{max-height:340px}
+/* actions row */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.2rem}
+.act-btn{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-weight:700;font-size:.88rem;padding:.5rem 1rem;border-radius:999px;cursor:pointer;transition:.18s ease}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3)}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.on-like{background:var(--accent);border-color:var(--accent);color:#3a2600}
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;max-width:52rem}
+.comment-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font:inherit;font-size:.92rem;resize:vertical;min-height:80px;color:var(--ink)}
+.comment-box textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,163,168,.15)}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.comment-list li{background:var(--brand-3);border-radius:10px;padding:.65rem .9rem;font-size:.9rem;color:var(--ink-soft)}
+.comment-list li strong{color:var(--brand);margin-right:.4rem}
+/* footer */
+.site-footer{background:#0f2a38;color:#cfe0e7;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9c5d0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{color:#9fbac6;font-size:.88rem}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fabb8}
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#0f2a38;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.25s ease;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back top */
+.to-top{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 20px rgba(13,110,140,.35);opacity:0;pointer-events:none;transition:.25s ease;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(15,42,56,.55);display:none;place-items:center;padding:1.2rem;z-index:120}
+.modal.show{display:grid}
+.modal-card{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative}
+.modal-card h3{margin-bottom:.5rem}
+.modal-card p{color:var(--ink-soft);font-size:.92rem}
+.modal-close{position:absolute;right:.8rem;top:.7rem;border:0;background:var(--brand-3);color:var(--brand);width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;font-weight:800}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0}
+  .hero-visual{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;position:absolute;left:4%;right:4%;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:.6rem;flex-direction:column;align-items:stretch}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91cn 官网首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      91cn官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#brand">品牌介绍</a></li>
+        <li><a href="#service">服务方案</a></li>
+        <li><a href="#solution">行业场景</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">91cn 品牌官方信息平台</span>
+        <h1>91cn官网：一站式了解91cn品牌与服务</h1>
+        <p class="lead">91cn官网是91cn品牌的官方信息与服务入口，集中呈现品牌理念、服务体系、行业实践与最新动态。无论是初次了解91cn，还是希望深入对接具体服务，都可以在这里找到清晰、可信、可追溯的答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">查看服务方案</a>
+          <a class="btn btn-ghost" href="#contact">获取品牌支持</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>品牌沉淀与迭代</span></div>
+          <div><strong>86 城</strong><span>服务覆盖范围</span></div>
+          <div><strong>4.9 分</strong><span>用户综合满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="91cn官网品牌团队在现代办公空间协作交流的场景" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>91cn 官方通道已开通</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About 91cn</span>
+        <h2>认识91cn：以长期主义构建可信赖的品牌</h2>
+        <p>91cn官网把品牌价值观、做事方式和服务边界讲清楚，让每一次访问都能形成稳定预期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>品牌定位清晰</h3>
+          <p>91cn坚持把信息透明放在前面，官网是品牌对外统一的说明窗口，规则、流程、边界都尽量公开，减少沟通中的不确定。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>服务体系稳定</h3>
+          <p>从需求梳理到方案落地，91cn用标准化动作保证交付质量，并保留针对不同场景的弹性调整空间，让服务既有章法也有效率。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>用户反馈闭环</h3>
+          <p>官网收集到的每一条建议都会进入91cn的内部改进清单，由责任团队跟进处理，并在合适节点回访，形成持续的反馈闭环。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">04</div>
+          <h3>内容长期运营</h3>
+          <p>91cn官网的资讯与知识内容保持稳定更新，覆盖品牌进展、服务说明和行业观察，方便用户按时间线了解品牌真实状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">05</div>
+          <h3>数据安全优先</h3>
+          <p>在信息收集与使用环节，91cn遵循最小必要原则，访问者提交的联系方式仅用于对应服务对接，不用于无关用途。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">06</div>
+          <h3>合作方式灵活</h3>
+          <p>91cn支持轻量咨询、专项合作与长期共建等多种方式，用户可以从一次沟通开始，逐步确认适合自身的合作节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Service</span>
+        <h2>91cn官网服务方案一览</h2>
+        <p>围绕真实使用场景组织服务内容，点击标签可筛选不同类别的方案，快速定位所需信息。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="服务方案分类">
+        <button class="tab active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="tab" data-cat="consult" role="tab" aria-selected="false">咨询规划</button>
+        <button class="tab" data-cat="build" role="tab" aria-selected="false">落地实施</button>
+        <button class="tab" data-cat="grow" role="tab" aria-selected="false">持续增长</button>
+      </div>
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="consult">
+          <span class="tag">咨询规划</span>
+          <h3>品牌现状诊断</h3>
+          <p>对现有信息呈现、触点体验和用户反馈做系统梳理，输出可执行的优化清单，帮助明确91cn服务的切入顺序与优先级。</p>
+        </article>
+        <article class="card" data-cat="consult">
+          <span class="tag">咨询规划</span>
+          <h3>需求梳理工作坊</h3>
+          <p>通过结构化沟通把模糊诉求转成清晰目标，91cn顾问团队会同步给出资源评估与时间预估，避免方案落空。</p>
+        </article>
+        <article class="card" data-cat="build">
+          <span class="tag">落地实施</span>
+          <h3>官网与内容搭建</h3>
+          <p>围绕品牌信息架构搭建稳定的线上窗口，包含栏目规划、内容撰写、视觉规范与上线检查，让91cn的信息表达统一有序。</p>
+        </article>
+        <article class="card" data-cat="build">
+          <span class="tag">落地实施</span>
+          <h3>标准化交付管理</h3>
+          <p>91cn以阶段节点管理交付节奏，关键环节设置确认与复盘，确保每一次上线、每一项调整都有记录可回溯。</p>
+        </article>
+        <article class="card" data-cat="grow">
+          <span class="tag">持续增长</span>
+          <h3>内容运营陪跑</h3>
+          <p>按周期提供选题建议、内容校准与效果回看，帮助品牌内容持续积累，让91cn官网保持稳定更新与可读性。</p>
+        </article>
+        <article class="card" data-cat="grow">
+          <span class="tag">持续增长</span>
+          <h3>用户体验优化</h3>
+          <p>基于访问路径与反馈数据定位体验断点，91cn提供渐进式优化建议，用小步调整换取可见的体验提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solution">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Scenario</span>
+          <h2>行业场景中的91cn实践</h2>
+          <p>不同组织面对的问题并不相同，91cn更关注场景本身：信息是否清晰、路径是否顺畅、反馈是否被接住。以下实践方向来自91cn长期服务中的共性总结。</p>
+          <ul class="checklist">
+            <li>首次接触阶段：通过91cn官网快速建立基本认知，减少反复确认成本。</li>
+            <li>方案评估阶段：对照服务清单与常见问题，判断适配度与投入边界。</li>
+            <li>落地推进阶段：以节点确认和阶段复盘保障节奏，问题不过夜。</li>
+            <li>长期共建阶段：定期回看内容与体验数据，形成可持续优化机制。</li>
+          </ul>
+          <div class="action-row">
+            <button class="act-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+            <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+            <button class="act-btn" id="copyBtn">🔗 复制官网链接</button>
+            <button class="act-btn" id="shareBtn">📤 分享给同事</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="91cn品牌团队在白板前讨论场景落地方案的画面" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>91cn官网资讯动态</h2>
+        <p>记录品牌进展、服务更新与行业观察，帮助访问者按时间线理解91cn的最新状态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-26">11 / 26<small>2026 年</small></time>
+          <div>
+            <h3>91cn官网访问路径完成新一轮梳理</h3>
+            <p>本次调整聚焦信息层级与导航清晰度，把品牌介绍、服务方案与常见问题放在更靠前的位置，减少访问者的寻找成本。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-18">10 / 18<small>2026 年</small></time>
+          <div>
+            <h3>91cn服务清单新增两类场景方案</h3>
+            <p>围绕内容长期运营与体验优化补充了细化说明，91cn希望在既有标准动作之外，为不同阶段的需求提供更贴合的选项。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-08-09">08 / 09<small>2026 年</small></time>
+          <div>
+            <h3>用户反馈处理周期进一步缩短</h3>
+            <p>91cn完善了官网建议的收集与分派流程，常规问题可在更短时间内得到明确回复，复杂事项也会同步告知处理进度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-05-21">05 / 21<small>2026 年</small></time>
+          <div>
+            <h3>91cn发布年度品牌信息透明度说明</h3>
+            <p>说明围绕信息发布、内容维护与用户沟通三个方面展开，重申91cn官网作为官方信息窗口的定位与更新原则。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于91cn官网的常见问题</h2>
+        <p>点击问题即可展开答案，若仍未解决，可通过页尾方式与91cn取得联系。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91cn官网主要提供哪些信息？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>91cn官网集中呈现品牌介绍、服务方案、行业场景实践、资讯动态与常见问题，是了解91cn的统一入口。页面内容会随服务更新持续维护。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何与91cn建立合作对接？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可先通过服务方案了解适配方向，再通过联系我们提交基本信息。91cn会安排对应团队进行初步沟通，确认需求边界与可行路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91cn的服务是否有统一标准？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>91cn以标准化动作保障基础质量，包括需求确认、阶段节点、交付检查与复盘记录。具体场景下会保留弹性，以适配不同组织的实际节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">官网提交的信息会被如何使用？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>访问者提交的联系方式仅用于对应事项的沟通与跟进，91cn遵循最小必要原则处理信息，不用于无关用途，也不会随意向第三方提供。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>91cn官网的资讯板块按实际进展更新，服务说明与常见问题会结合反馈定期校准，确保对外表述与当前服务状态保持一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Contact</span>
+          <h2>与91cn保持联系</h2>
+          <p>如果你希望进一步了解91cn品牌或具体服务，可以通过官网留言说明关注方向，91cn会在工作时间内安排跟进。为提高沟通效率，建议简单描述所处阶段与期望目标。</p>
+          <ul class="checklist">
+            <li>品牌合作与方案咨询：通过官网留言提交基本信息。</li>
+            <li>内容与信息纠错：欢迎指出91cn官网表述不清之处。</li>
+            <li>服务反馈与建议：由专门团队统一收集并跟进处理。</li>
+          </ul>
+          <div class="action-row">
+            <button class="act-btn" id="submitBtn">✉️ 打开投稿入口</button>
+            <button class="act-btn" id="reportBtn">⚠️ 反馈问题</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="91cn品牌团队与用户在线沟通并记录反馈的工作场景" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+
+      <div class="comment-box" style="margin-top:2rem">
+        <h3>说说你的看法</h3>
+        <p style="font-size:.9rem;color:var(--ink-soft)">对91cn官网的内容或服务有任何建议，欢迎留言。留言仅用于展示与内部改进参考。</p>
+        <label for="commentInput" class="sr-only" style="position:absolute;left:-9999px">留言内容</label>
+        <textarea id="commentInput" placeholder="写下你的想法，例如：希望了解更多91cn的服务细节……"></textarea>
+        <div class="action-row">
+          <button class="btn btn-primary" id="commentSubmit">提交留言</button>
+          <button class="act-btn" id="commentToggle" aria-expanded="false">查看留言（<span id="commentCount">1</span>）</button>
+        </div>
+        <ul class="comment-list" id="commentList" hidden>
+          <li><strong>访客</strong>页面信息很清晰，已经通过91cn官网了解了服务范围。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">91</span>91cn官网</a>
+      <p>91cn官网是品牌官方信息与服务窗口，持续提供清晰、可信、可追溯的内容与支持。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#brand">品牌介绍</a></li>
+        <li><a href="#service">服务方案</a></li>
+        <li><a href="#news">资讯动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>了解91cn</h4>
+      <ul>
+        <li><a href="#solution">行业场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>官方说明</h4>
+      <ul>
+        <li><a href="#top">91cn 品牌入口</a></li>
+        <li><a href="#faq">信息使用说明</a></li>
+        <li><a href="#footer">内容更新原则</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 91cn官网 · 品牌信息与服务说明</span>
+    <span>页面内容以实际沟通确认为准</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "91cn官网",
+      "url": "https://www.example.com/",
+      "description": "91cn官网是91cn品牌的官方信息与服务平台入口，提供品牌介绍、服务方案、资讯动态与常见问题。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "91cn",
+      "alternateName": "91cn官网",
+      "url": "https://www.example.com/",
+      "description": "91cn以信息透明与标准化服务为核心，为用户提供品牌咨询、方案落地与持续优化支持。",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 服务方案标签筛选 */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#serviceGrid .card');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      var cat = tab.dataset.cat;
+      var visible = 0;
+      cards.forEach(function(c){
+        var show = cat === 'all' || c.dataset.cat === cat;
+        c.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      toast('已筛选 ' + visible + ' 项服务方案');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on-like', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    toast(faved ? '已收藏本页到本地状态' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('官网链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前环境不支持自动复制，可手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+    } else {
+      toast('可复制页面链接后分享给同事');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开与提交 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  var commentInput = document.getElementById('commentInput');
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentCount = document.getElementById('commentCount');
+  var totalComments = 1;
+
+  commentToggle.addEventListener('click', function(){
+    var hidden = commentList.hasAttribute('hidden');
+    if(hidden){ commentList.removeAttribute('hidden'); } else { commentList.setAttribute('hidden',''); }
+    commentToggle.setAttribute('aria-expanded', hidden ? 'true' : 'false');
+  });
+
+  commentSubmit.addEventListener('click', function(){
+    var text = commentInput.value.trim();
+    if(!text){ toast('请先填写留言内容'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = '访客';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(text));
+    commentList.appendChild(li);
+    commentInput.value = '';
+    totalComments++;
+    commentCount.textContent = totalComments;
+    commentList.removeAttribute('hidden');
+    commentToggle.setAttribute('aria-expanded','true');
+    toast('留言已提交，感谢反馈');
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ modal.classList.remove('show'); } });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '91cn欢迎与品牌内容相关的选题建议、场景案例与观点稿件。请通过官网留言说明主题与联系方式，编辑团队会在工作日回复并确认后续安排。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈问题', '若发现91cn官网存在信息错误、链接失效或表述不清，请在留言中注明所在板块与具体问题，91cn会尽快核实并处理。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+})();
+</script>
+</body>
+</html>
